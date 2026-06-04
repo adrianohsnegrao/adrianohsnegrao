@@ -22,7 +22,7 @@ My main focus is on **performance, clean architecture, and delivering value thro
 ---
 
 ### 📫 How to reach me
-- LinkedIn: [linkedin.com/in/adrianonegrao](https://www.linkedin.com/in/adrianonegrao)  
+- LinkedIn: [linkedin.com/in/adrianohenriquesouzanegrao](https://www.linkedin.com/in/adrianohenriquesouzanegrao/)  
 - Email: [adrianohsn2022@gmail.com](mailto:adrianohsn2022@gmail.com)
 
 ---
