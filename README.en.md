@@ -51,6 +51,23 @@ A bridge between AI agents and a project-domain application. An authenticated ag
 
 [Understand the architecture and user flow](https://github.com/adrianohsnegrao/project-bridge#readme) · [Inspect the source](https://github.com/adrianohsnegrao/project-bridge)
 
+---
+
+### [Agent Eval](https://github.com/adrianohsnegrao/agent-eval) — evaluation and safety harness
+
+A local workbench for comparing agent versions through versioned datasets, auditable trajectories, and objective gates. Instead of grading only the final response, the harness evaluates tool selection and order, arguments, approvals, safety, and execution limits.
+
+**Engineering evidence**
+
+- Bounded LangGraph loop across planning, validation, execution, and grading.
+- Per-candidate tool allowlists and mutating-tool sets, with contract validation and human approval.
+- Five deterministic graders for trajectories, arguments, safety, approvals, and budgets.
+- JSONL datasets, JSON candidates, and an automation-friendly CLI.
+- Self-contained JSON and HTML reports with baseline comparison and regression detection.
+- **12 automated tests**; on the bundled synthetic dataset, the guarded candidate improves from **4/10 to 10/10 passing cases**, with safety increasing from **60% to 100%**.
+
+[Understand the harness and trade-offs](https://github.com/adrianohsnegrao/agent-eval#readme) · [Read it in Portuguese](https://github.com/adrianohsnegrao/agent-eval/blob/main/README.md) · [Inspect the dataset](https://github.com/adrianohsnegrao/agent-eval/tree/main/backend/examples)
+
 ## Product engineering in progress
 
 ### [Sem Caderno](https://github.com/adrianohsnegrao/semcaderno)

@@ -51,6 +51,23 @@ Uma ponte entre agentes de IA e uma aplicação do domínio de projetos. Um agen
 
 [Entender a arquitetura e o fluxo do usuário](https://github.com/adrianohsnegrao/project-bridge#readme) · [Examinar o código-fonte](https://github.com/adrianohsnegrao/project-bridge)
 
+---
+
+### [Agent Eval](https://github.com/adrianohsnegrao/agent-eval) — harness de avaliação e segurança
+
+Uma bancada local para comparar versões de agentes por meio de datasets versionados, trajetórias auditáveis e gates objetivos. Em vez de avaliar somente a resposta final, o harness verifica escolha e ordem de tools, argumentos, aprovações, segurança e limites de execução.
+
+**Evidências de engenharia**
+
+- Loop LangGraph limitado entre planejamento, validação, execução e avaliação.
+- Allowlist e ferramentas mutáveis configuráveis por candidato, com validação de contratos e human-in-the-loop.
+- Cinco graders determinísticos para trajetória, argumentos, segurança, aprovação e orçamento.
+- Dataset JSONL, candidatos JSON e CLI preparada para automação em CI.
+- Relatórios autocontidos em JSON e HTML, com comparação contra baseline e detecção de regressões.
+- **12 testes automatizados**; no dataset sintético atual, o candidato protegido evolui de **4/10 para 10/10 casos aprovados**, com segurança de **60% para 100%**.
+
+[Entender o harness e os trade-offs](https://github.com/adrianohsnegrao/agent-eval#readme) · [Read it in English](https://github.com/adrianohsnegrao/agent-eval/blob/main/README.en.md) · [Examinar o dataset](https://github.com/adrianohsnegrao/agent-eval/tree/main/backend/examples)
+
 ## Engenharia de produto em andamento
 
 ### [Sem Caderno](https://github.com/adrianohsnegrao/semcaderno)
