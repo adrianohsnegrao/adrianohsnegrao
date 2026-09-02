@@ -1,91 +1,95 @@
 # Adriano Negrão
 
-### Full-Stack Engineer focused on Applied AI and reliable software systems
+### Engenheiro Full Stack com foco em IA aplicada e sistemas de software confiáveis
 
-I am a software engineer with more than 12 years of experience building web applications, APIs, ERP systems, and SaaS products. My background is centered on PHP and JavaScript ecosystems, and my current work expands that foundation into applied AI: grounded RAG, agentic workflows, MCP integrations, evaluations, guardrails, human approval, and observability.
+[Português](README.md) | [English](README.en.md)
 
-I care about the engineering around the model as much as the model itself — context quality, typed contracts, safe execution boundaries, measurable behavior, failure handling, and interfaces that remain understandable to ordinary users.
+Sou engenheiro de software com mais de 12 anos de experiência no desenvolvimento de aplicações web, APIs, sistemas ERP e produtos SaaS. Minha trajetória foi construída principalmente nos ecossistemas PHP e JavaScript e, atualmente, estou ampliando essa base para a engenharia de IA aplicada: RAG fundamentado, fluxos agentic, integrações MCP, avaliações, guardrails, aprovação humana e observabilidade.
+
+Dou tanta importância à engenharia ao redor do modelo quanto ao próprio modelo — qualidade do contexto, contratos tipados, limites seguros de execução, comportamento mensurável, tratamento de falhas e interfaces que continuem compreensíveis para usuários comuns.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Adriano%20Negr%C3%A3o-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrianohenriquesouzanegrao/)
 [![Email](https://img.shields.io/badge/Email-adrianohsn2022%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:adrianohsn2022@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B55%2092%2098165--9847-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5592981659847)
 [![GitHub](https://img.shields.io/badge/GitHub-adrianohsnegrao-181717?logo=github&logoColor=white)](https://github.com/adrianohsnegrao)
 
-I am open to Full-Stack and Applied AI Engineering opportunities where product experience, sound architecture, and responsible AI delivery matter.
+Estou aberto a oportunidades como Engenheiro Full Stack e Engenheiro de IA Aplicada nas quais experiência de produto, arquitetura consistente e uso responsável de IA sejam relevantes.
 
-## Featured applied AI projects
+## Projetos de IA aplicada em destaque
 
-### [Policy Engine](https://github.com/adrianohsnegrao/policy-engine) — grounded and evaluable RAG
+### [Policy Engine](https://github.com/adrianohsnegrao/policy-engine) — RAG fundamentado e avaliável
 
-A local policy knowledge center that answers only when the available documents provide enough support. Users can inspect the retrieved passages, open the complete source, and understand why the system answered or refused.
+Uma central local de políticas que responde somente quando os documentos disponíveis oferecem suporte suficiente. O usuário pode inspecionar os trechos recuperados, abrir a fonte completa e entender por que o sistema respondeu ou recusou.
 
-**Engineering evidence**
+**Evidências de engenharia**
 
-- Hybrid retrieval with BM25, multilingual embeddings, Reciprocal Rank Fusion, and reranking.
-- LangGraph workflow with typed state, evidence gate, conditional routing, and safe refusal.
-- Prompt-injection detection and pre-retrieval document quarantine.
-- Optional OpenAI and Gemini adapters behind citation validation and a local extractive fallback.
-- OpenTelemetry traces, retrieval metrics, and a versioned evaluation pipeline.
-- **21 automated tests** and a **15-case golden dataset**.
-- On the current synthetic dataset, the documented hybrid run improves from **12/15 to 15/15 passing cases** compared with the BM25 baseline; the repository explains the dataset limits and latency trade-off.
+- Recuperação híbrida com BM25, embeddings multilíngues, Reciprocal Rank Fusion e reranking.
+- Fluxo LangGraph com estado tipado, gate de evidência, rotas condicionais e recusa segura.
+- Detecção de prompt injection e quarentena de documentos antes do retrieval.
+- Adapters opcionais para OpenAI e Gemini, com validação de citações e fallback extrativo local.
+- Traces OpenTelemetry, métricas de retrieval e pipeline versionado de avaliação.
+- **21 testes automatizados** e um **golden dataset com 15 casos**.
+- No dataset sintético atual, a execução híbrida documentada evolui de **12/15 para 15/15 casos aprovados** em comparação com a baseline BM25; o repositório também explica os limites do conjunto e o trade-off de latência.
 
-[Read the case study in Portuguese](https://github.com/adrianohsnegrao/policy-engine#readme) · [Read it in English](https://github.com/adrianohsnegrao/policy-engine/blob/main/README.en.md) · [Inspect the evaluation results](https://github.com/adrianohsnegrao/policy-engine/tree/main/backend/evals/results)
+[Ler o case em português](https://github.com/adrianohsnegrao/policy-engine#readme) · [Read it in English](https://github.com/adrianohsnegrao/policy-engine/blob/main/README.en.md) · [Ver os resultados das avaliações](https://github.com/adrianohsnegrao/policy-engine/tree/main/backend/evals/results)
 
 ---
 
-### [Project Bridge](https://github.com/adrianohsnegrao/project-bridge) — governed MCP integration
+### [Project Bridge](https://github.com/adrianohsnegrao/project-bridge) — integração MCP governada
 
-A bridge between AI agents and a project-domain application. An authenticated agent can read structured context and propose changes, but every mutation remains pending until a person reviews it.
+Uma ponte entre agentes de IA e uma aplicação do domínio de projetos. Um agente autenticado pode consultar contexto estruturado e propor alterações, mas toda mutação permanece pendente até ser revisada por uma pessoa.
 
-**Engineering evidence**
+**Evidências de engenharia**
 
-- MCP resources, typed tools, reusable prompt, and resource-update notifications.
-- Streamable HTTP and `stdio` transports.
-- Bearer authentication, tool-level scopes, Zod contracts, and backend RBAC.
-- Human-in-the-loop approval for task creation, task updates, and blocker resolution.
-- Idempotency, optimistic concurrency, transactional outbox, and audit history.
-- OpenTelemetry spans with local inspection and optional OTLP export.
-- **18 automated contract and integration scenarios**, with CI, type checking, and production build.
+- MCP resources, tools tipadas, prompt reutilizável e notificações de atualização de resources.
+- Transportes Streamable HTTP e `stdio`.
+- Autenticação Bearer, escopos por categoria de tool, contratos Zod e RBAC no backend.
+- Human-in-the-loop para criação e atualização de tarefas e resolução de impedimentos.
+- Idempotência, concorrência otimista, outbox transacional e histórico de auditoria.
+- Spans OpenTelemetry com inspeção local e exportação OTLP opcional.
+- **18 cenários automatizados de contrato e integração**, com CI, verificação de tipos e build de produção.
 
-[Understand the architecture and user flow](https://github.com/adrianohsnegrao/project-bridge#readme) · [Inspect the source](https://github.com/adrianohsnegrao/project-bridge)
+[Entender a arquitetura e o fluxo do usuário](https://github.com/adrianohsnegrao/project-bridge#readme) · [Examinar o código-fonte](https://github.com/adrianohsnegrao/project-bridge)
 
-## Product engineering in progress
+## Engenharia de produto em andamento
 
 ### [Sem Caderno](https://github.com/adrianohsnegrao/semcaderno)
 
-A specification-driven management product for small Brazilian businesses that still record sales, customer debts, expenses, and payments in notebooks. The repository currently emphasizes domain boundaries, authentication and session security, PostgreSQL persistence, architecture validation, and contract tests. The complete product UI is still under development, so I present it as ongoing engineering work rather than a finished application.
+Um produto orientado por especificações para pequenos negócios brasileiros que ainda registram vendas, fiados, despesas e pagamentos em cadernos. Atualmente, o repositório enfatiza limites de domínio, segurança de autenticação e sessões, persistência PostgreSQL, validação arquitetural e testes de contrato. A interface completa do produto ainda está em desenvolvimento; por isso, apresento-o como trabalho de engenharia em andamento, e não como uma aplicação concluída.
 
-## Technical focus
+## Foco técnico
 
-| Area | Technologies and practices |
+| Área | Tecnologias e práticas |
 |---|---|
-| Applied AI | RAG, LangGraph, MCP, prompt and context engineering, evaluations, guardrails, human-in-the-loop, OpenTelemetry |
-| Backend | PHP, Laravel, Symfony, Python, FastAPI, Node.js, REST APIs |
-| Frontend | TypeScript, JavaScript, React, Vue.js, accessible product interfaces |
-| Data and infrastructure | SQL, PostgreSQL, SQLite, Docker, AWS, Azure, GitHub Actions, CI/CD |
-| Engineering | Clean Architecture, SOLID, TDD, typed contracts, observability, auditability, secure-by-design workflows |
+| IA aplicada | RAG, LangGraph, MCP, engenharia de prompts e contexto, avaliações, guardrails, human-in-the-loop, OpenTelemetry |
+| Backend | PHP, Laravel, Symfony, Python, FastAPI, Node.js, APIs REST |
+| Frontend | TypeScript, JavaScript, React, Vue.js, interfaces de produto acessíveis |
+| Dados e infraestrutura | SQL, PostgreSQL, SQLite, Docker, AWS, Azure, GitHub Actions, CI/CD |
+| Engenharia | Clean Architecture, SOLID, TDD, contratos tipados, observabilidade, auditoria, secure-by-design |
 
-## How I approach AI engineering
+## Como abordo a engenharia de IA
 
-- **Ground answers before generating them.** Retrieval quality and evidence gates come before fluent output.
-- **Evaluate behavior, not just demos.** Golden datasets, deterministic checks, traces, and regression thresholds make improvements measurable.
-- **Keep authority outside the model.** Authentication, authorization, idempotency, validation, and human approval belong to the application.
-- **Design for failure.** Unsupported questions, invalid citations, unavailable providers, conflicting updates, and delivery failures need explicit paths.
-- **Build for people.** AI capabilities should appear inside clear, accessible product experiences rather than forcing every user into a chatbot.
+- **Fundamentar antes de gerar.** A qualidade do retrieval e os gates de evidência vêm antes de uma resposta fluente.
+- **Avaliar comportamentos, não apenas demonstrações.** Golden datasets, verificações determinísticas, traces e limites de regressão tornam as melhorias mensuráveis.
+- **Manter a autoridade fora do modelo.** Autenticação, autorização, idempotência, validação e aprovação humana pertencem à aplicação.
+- **Projetar para falhas.** Perguntas sem suporte, citações inválidas, provedores indisponíveis, atualizações conflitantes e falhas de entrega precisam de caminhos explícitos.
+- **Construir para pessoas.** Recursos de IA devem aparecer dentro de experiências claras e acessíveis, sem obrigar todo usuário a interagir com um chatbot.
 
-## Earlier experience
+## Experiência anterior
 
-My professional foundation includes more than 12 years working with:
+Minha base profissional inclui mais de 12 anos trabalhando com:
 
-- PHP applications using Laravel and Symfony;
-- JavaScript and TypeScript applications using React, Vue.js, and Node.js;
-- ERP systems, APIs, SaaS platforms, workflow automation, and cloud environments;
-- performance, maintainability, agile delivery, and continuous improvement.
+- aplicações PHP usando Laravel e Symfony;
+- aplicações JavaScript e TypeScript usando React, Vue.js e Node.js;
+- sistemas ERP, APIs, plataformas SaaS, automação de fluxos e ambientes de nuvem;
+- performance, manutenibilidade, entregas ágeis e melhoria contínua.
 
-I am currently building and documenting applied AI systems in public, turning study into reproducible software with tests, architectural decisions, known limitations, and measurable results.
+Atualmente, construo e documento sistemas de IA aplicada de forma pública, transformando aprendizado em software reproduzível, com testes, decisões arquiteturais, limitações conhecidas e resultados mensuráveis.
 
-## Contact
+## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/adrianohenriquesouzanegrao/)
-- [Email](mailto:adrianohsn2022@gmail.com)
+- [E-mail](mailto:adrianohsn2022@gmail.com)
+- Telefone/WhatsApp: [`+55 92 98165-9847`](https://wa.me/5592981659847)
 
-If you are looking for an engineer who combines established full-stack experience with practical AI systems engineering, feel free to get in touch.
+Se você procura um engenheiro que combine experiência full-stack consolidada com engenharia prática de sistemas de IA, fique à vontade para entrar em contato.
